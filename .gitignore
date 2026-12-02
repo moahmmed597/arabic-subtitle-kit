@@ -1,0 +1,6 @@
+api_keys.json
+*.sup
+*.srt
+__pycache__/
+bot_config.json
+*token*.txt
